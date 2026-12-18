@@ -1,0 +1,11 @@
+name: Idea
+description: Suggest something for No Paw's Land
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: A new mode, cosmetic, creature, map... tell us!
+    validations:
+      required: true

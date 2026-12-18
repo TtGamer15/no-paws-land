@@ -1,0 +1,4 @@
+# Game files go in Releases, not in the repo
+*.apk
+*.obb
+*.aab

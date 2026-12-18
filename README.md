@@ -1,1 +1,78 @@
-# no-paws-land
+<p align="center">
+  <img src="docs/banner.jpg" alt="No Paw's Land" width="100%">
+</p>
+
+<h3 align="center">A Gorilla Tag–style fox war game for Meta Quest</h3>
+
+<p align="center">
+  <a href="https://discord.gg/8N836xtmXn"><img alt="Join the Discord" src="https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?logo=discord&logoColor=white"></a>
+  <a href="https://youtu.be/Rdg2DIEcl8E"><img alt="Watch the trailer" src="https://img.shields.io/badge/YouTube-Watch%20the%20trailer-FF0000?logo=youtube&logoColor=white"></a>
+  <img alt="Status: in development" src="https://img.shields.io/badge/status-in%20development-c8202b">
+  <img alt="Coming to SideQuest" src="https://img.shields.io/badge/coming%20to-SideQuest-ff6a00">
+  <img alt="Meta Quest 2, 3, 3S and Pro" src="https://img.shields.io/badge/Meta%20Quest-2%20%7C%203%20%7C%203S%20%7C%20Pro-1c1c1c">
+</p>
+
+---
+
+## 🦊 About
+
+**No Paw's Land** is a VR game where you play as a fox and get around by running and climbing with your arms. Play with your friends in private lobbies, hunt each other down, race on motorcycles, and explore a big story campaign.
+
+## 🎮 Game modes
+
+| Mode | What it is |
+| --- | --- |
+| **Normal** | The classic way to play with your friends. |
+| **Infection** | Get tagged and you're infected. Then help hunt down everyone else until no one is left. |
+| **Be the Monster** | Play as one of the monsters and hunt down the foxes. |
+| **Tail Gunners** | Race around on motorcycles and shoot the other players while you're both on the move. |
+| **Story Mode** | A big story campaign. More about it soon 👀 |
+
+🔒 **Private lobbies:** play with just your friends using a lobby code.
+
+## 📥 Download
+
+No Paw's Land is coming to **[SideQuest](https://sidequestvr.com)**, the free app store for Quest games. We're aiming for **mid-January 2027**.
+
+When it's out, the game file will be on this page under **[Releases](../../releases)**, and you'll be able to install it straight from SideQuest in your headset.
+
+**Never used SideQuest?** It takes about 10–15 minutes to set up once:
+
+1. Make a free Meta developer account at **developers.meta.com** (same account as your headset).
+2. In the **Meta Horizon** app on your phone: **Devices → your headset → Headset Settings → Developer Mode → On**, then restart the headset.
+3. On your PC, get the **SideQuest Easy Installer** from **[sidequestvr.com/setup-howto](https://sidequestvr.com/setup-howto)**, plug in your Quest and allow USB debugging.
+4. Click **Install SideQuest in your headset**, open it from **Unknown Sources**, and link it with the 6-digit code at **sdq.st/link**.
+5. Search **No Paw's Land** in SideQuest and install it.
+
+The full step-by-step guide is in **#how-to-install** on our [Discord](https://discord.gg/8N836xtmXn).
+
+## 🗺️ Roadmap
+
+- [x] Discord server and trailer
+- [ ] Base game: lobby, Normal mode and Infection (being built by Easton)
+- [ ] Our additions on top: Be the Monster, Tail Gunners, Story Mode, online servers and more
+- [ ] Private beta for testers on SideQuest
+- [ ] **Public release on SideQuest**
+
+See **[CHANGELOG.md](CHANGELOG.md)** for what's in each version.
+
+## 🐞 Bugs and ideas
+
+Found a bug or have an idea? Tell us in **#bug-reports** or **#suggestions** on the [Discord](https://discord.gg/8N836xtmXn). You can also [open an issue](../../issues/new/choose) here.
+
+## 🔒 Privacy
+
+Read our [privacy policy](https://ttgamer15.github.io/nopawsland/privacy/).
+
+## 🙌 Credits
+
+- 🎮 Game made by **Easton** ([East_dev on Fiverr](https://www.fiverr.com/east_dev))
+- 🦊 Expanded by the **Tt and Siguy** team, with AI helping us with code that goes beyond our own coding skills
+- 📺 Follow the development on the [Tt and Siguy YouTube channel](https://www.youtube.com/channel/UCec7Iwj04FYZySK8wRrjyVw)
+
+---
+
+<p align="center">
+  <img src="docs/icon.png" alt="" width="64"><br>
+  <sub>© 2026 Tt and Siguy. All rights reserved. This page hosts downloads and info for No Paw's Land.</sub>
+</p>

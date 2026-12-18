@@ -1,0 +1,31 @@
+name: Bug report
+description: Something in No Paw's Land isn't working right
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping make No Paw's Land better! The quickest way to get help is still the #bug-reports channel on our Discord.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: "1. Join a lobby\n2. Pick Infection\n3. ..."
+  - type: dropdown
+    id: headset
+    attributes:
+      label: Headset
+      options: [Quest 3, Quest 3S, Quest 2, Quest Pro, Other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      placeholder: "for example v0.2.0"
