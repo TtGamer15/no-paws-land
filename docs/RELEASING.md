@@ -21,7 +21,9 @@ This is the checklist for getting a build of No Paw's Land onto SideQuest. SideQ
 
 SideQuest picks up the new file from the link on the listing. After the first approval, updates go live without waiting.
 
+Publishing also posts the release in the Discord's **#game-updates** channel by itself, with the notes and a download link. Betas get a 🧪 beta post. (This needs the `DISCORD_WEBHOOK` secret; the setup is at the top of `.github/workflows/discord-release.yml`.)
+
 ## Don't
 
 - Don't upload a fake or empty `.apk` just to fill the listing.
-- Don't put passwords, keys or server secrets (Photon, EOS) in this repo. It's public.
+- Don't put passwords, keys, server secrets (Photon, EOS, the shop) or the Discord webhook link in this repo. It's public. Secrets go in **Settings → Secrets and variables → Actions**.

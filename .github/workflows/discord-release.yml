@@ -1,0 +1,68 @@
+# Posts every new release (and beta) into the No Paw's Land Discord.
+#
+# One-time setup:
+#   1. Discord: #game-updates > Edit Channel > Integrations > Webhooks > New Webhook > Copy Webhook URL
+#   2. GitHub: this repo > Settings > Secrets and variables > Actions > New repository secret
+#        Name:   DISCORD_WEBHOOK
+#        Secret: (paste the webhook URL)
+#
+# Never paste the webhook URL into a file in this repo. It's public.
+
+name: Post release to Discord
+
+on:
+  release:
+    types: [published]
+
+permissions: {}
+
+jobs:
+  discord:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send the release to Discord
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          REL_NAME: ${{ github.event.release.name }}
+          REL_TAG: ${{ github.event.release.tag_name }}
+          REL_BODY: ${{ github.event.release.body }}
+          REL_URL: ${{ github.event.release.html_url }}
+          REL_PRE: ${{ github.event.release.prerelease }}
+          REL_ASSETS: ${{ toJson(github.event.release.assets) }}
+          INSTALL_CHANNEL: "1583280308508430336"
+          ICON: https://ttgamer15.github.io/nopawsland/store/NPL_Icon_512x512.png
+        run: |
+          if [ -z "$WEBHOOK" ]; then
+            echo "::warning::No DISCORD_WEBHOOK secret yet, so nothing was posted."
+            exit 0
+          fi
+
+          payload=$(jq -n \
+            --arg name "$REL_NAME" --arg tag "$REL_TAG" --arg body "$REL_BODY" \
+            --arg url "$REL_URL" --arg pre "$REL_PRE" --argjson assets "$REL_ASSETS" \
+            --arg chan "$INSTALL_CHANNEL" --arg icon "$ICON" '
+            ($name | if . == "" then $tag else . end) as $title
+            | ([$assets[] | select(.name | ascii_downcase | endswith(".apk"))][0].browser_download_url // $url) as $dl
+            | ($body | if . == "" then "A new update is out! Check the release page for what changed." else . end) as $notes
+            | {
+                username: "No Paw\u0027s Land Updates",
+                avatar_url: $icon,
+                allowed_mentions: { parse: [] },
+                embeds: [{
+                  title: (if $pre == "true"
+                          then "🧪 Beta \($title) is out!"
+                          else "🦊 No Paw\u0027s Land \($title) is out!" end),
+                  url: $url,
+                  color: (if $pre == "true" then 5793266 else 13137194 end),
+                  description: (if ($notes | length) > 3500 then ($notes[0:3500] + "…") else $notes end),
+                  fields: [
+                    { name: "📥 Download", value: "[Get the game file](\($dl))", inline: true },
+                    { name: "📲 How to install", value: "<#\($chan)>", inline: true }
+                  ],
+                  thumbnail: { url: $icon },
+                  footer: { text: "Version \($tag)" }
+                }]
+              }')
+
+          curl --fail-with-body -sS -H "Content-Type: application/json" -d "$payload" "$WEBHOOK"
+          echo "Posted $REL_TAG to Discord."
