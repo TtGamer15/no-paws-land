@@ -30,6 +30,12 @@
 
 🔒 **Private lobbies:** play with just your friends using a lobby code.
 
+## 🏝️ Explore Grimtide Island
+
+<a href="https://ttgamer15.github.io/nopawsland/grimtide/"><img src="docs/grimtide-map.jpg" alt="Map of Grimtide Island" width="100%"></a>
+
+**[Open the Grimtide Island map](https://ttgamer15.github.io/nopawsland/grimtide/)** and tap an area to see the creatures that live there, the places to find, and what's still waiting to be discovered. It's the island from our nature show **Stories from Grimtide** ([watch the trailer](https://www.youtube.com/watch?v=Id7nrjgzcRc)). More creatures and plants get added as we make them.
+
 ## 📥 Download
 
 No Paw's Land is coming to **[SideQuest](https://sidequestvr.com)**, the free app store for Quest games. We're aiming for **mid-January 2027**.
