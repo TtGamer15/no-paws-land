@@ -38,6 +38,14 @@
 
 **[Take the creature quiz](https://ttgamer15.github.io/nopawsland/grimtide/quiz.html)**: you get a creature's name, you match its picture, home, clue and size, and it shows you what you got right and wrong.
 
+## 🎉 No Paw's Land Party
+
+<a href="https://ttgamer15.github.io/nopawsland/party/"><img src="docs/party.jpg" alt="No Paw's Land Party: creatures from Grimtide Island racing over a ship full of traps" width="100%"></a>
+
+**[Play No Paw's Land Party](https://ttgamer15.github.io/nopawsland/party/)** right in your browser, for free. Everybody grabs something out of a supply crate and builds it into the obstacle course, then you all race for the flag and try to survive it. It has seven creatures from Grimtide Island and six maps.
+
+Play alone with bots, together on one screen, or online: open a room and send your friends the link or the code. It works on phones, tablets and computers, and there's nothing to download.
+
 ## 📥 Download
 
 No Paw's Land is coming to **[SideQuest](https://sidequestvr.com)**, the free app store for Quest games. We're aiming for **mid-January 2027**.
