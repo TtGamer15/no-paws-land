@@ -39,7 +39,7 @@
 
 <a href="https://ttgamer15.github.io/nopawsland/grimtide/#world"><img src="docs/world-map.jpg" alt="The whole map: Grimtide Island, twelve more islands and the mainland" width="100%"></a>
 
-Grimtide isn't alone out there. **[Zoom out](https://ttgamer15.github.io/nopawsland/grimtide/#world)** to see twelve more islands and the mainland, with its harbor, its city and the front line of the war, and find out which creatures live there too.
+Grimtide isn't alone out there. **[Zoom out](https://ttgamer15.github.io/nopawsland/grimtide/#world)** to see twelve more islands and the mainland, with its harbor, its city and the front line of the war, and find out which creatures live there too. Seven of them live only on the mainland: Gulligator, Ratcoon, Barboar, Bearch, Scarecrane, Owlynx and Coyotoise.
 
 **[Take the creature quiz](https://ttgamer15.github.io/nopawsland/grimtide/quiz.html)**: you get a creature's name, you match its picture, home, clue and size, and it shows you what you got right and wrong.
 
