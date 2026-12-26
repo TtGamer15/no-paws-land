@@ -37,13 +37,17 @@
 
 **[Open the Grimtide Island map](https://ttgamer15.github.io/nopawsland/grimtide/)** and tap an area to see the creatures that live there, the places to find, and what's still waiting to be discovered. It's the island from our nature show **Stories from Grimtide** ([watch the trailer](https://www.youtube.com/watch?v=Id7nrjgzcRc)). More creatures and plants get added as we make them.
 
+<a href="https://ttgamer15.github.io/nopawsland/grimtide/#world"><img src="docs/world-map.jpg" alt="The whole map: Grimtide Island, twelve more islands and the mainland" width="100%"></a>
+
+Grimtide isn't alone out there. **[Zoom out](https://ttgamer15.github.io/nopawsland/grimtide/#world)** to see twelve more islands and the mainland, with its harbor, its city and the front line of the war, and find out which creatures live there too.
+
 **[Take the creature quiz](https://ttgamer15.github.io/nopawsland/grimtide/quiz.html)**: you get a creature's name, you match its picture, home, clue and size, and it shows you what you got right and wrong.
 
 ## 🎉 No Paw's Land Party
 
 <a href="https://ttgamer15.github.io/nopawsland/party/"><img src="docs/party.jpg" alt="No Paw's Land Party: creatures from Grimtide Island racing over a ship full of traps" width="100%"></a>
 
-**[Play No Paw's Land Party](https://ttgamer15.github.io/nopawsland/party/)** right in your browser, for free. Everybody grabs something out of a supply crate and builds it into the obstacle course, then you all race for the flag and try to survive it. It has seven creatures from Grimtide Island and six maps.
+**[Play No Paw's Land Party](https://ttgamer15.github.io/nopawsland/party/)** right in your browser, for free. Everybody grabs something out of a supply crate and builds it into the obstacle course, then you all race for the flag and try to survive it. It has seven creatures from Grimtide Island and ten maps, and each one has its own trick: the submarine dives, the washing lines in the old town are bouncy, and somebody can fire up the rocket while you're still under it.
 
 Play alone with bots, together on one screen, or online: open a room and send your friends the link or the code. It works on phones, tablets and computers, and there's nothing to download.
 
