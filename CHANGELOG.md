@@ -6,4 +6,4 @@ Version numbers go **major.minor.patch** (for example `0.2.1`). Beta versions st
 ## Unreleased
 
 - Base game in progress: lobby, Normal mode and Infection (being built by Easton)
-- Next up after that: Be the Monster, Tail Gunners, Story Mode and online servers
+- Next up after that: Be the Monster, Tail Gunners, Battle Royale, Story Mode and online servers

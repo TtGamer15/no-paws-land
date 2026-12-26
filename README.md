@@ -16,7 +16,7 @@
 
 ## 🦊 About
 
-**No Paw's Land** is a VR game where you play as a fox and get around by running and climbing with your arms. Play with your friends in private lobbies, hunt each other down, race on motorcycles, and explore a big story campaign.
+**No Paw's Land** is a VR game where you play as a fox and get around by running and climbing with your arms. Play with your friends in private lobbies, hunt each other down, be the last fox standing, race on motorcycles, and explore a big story campaign.
 
 ## 🎮 Game modes
 
@@ -26,6 +26,7 @@
 | **Infection** | Get tagged and you're infected. Then help hunt down everyone else until no one is left. |
 | **Be the Monster** | Play as one of the monsters and hunt down the foxes. |
 | **Tail Gunners** | Race around on motorcycles and shoot the other players while you're both on the move. |
+| **Battle Royale** | The safe zone keeps shrinking. The last fox standing wins. |
 | **Story Mode** | A big story campaign. More about it soon 👀 |
 
 🔒 **Private lobbies:** play with just your friends using a lobby code.
@@ -66,7 +67,7 @@ The full step-by-step guide is in **#how-to-install** on our [Discord](https://d
 
 - [x] Discord server and trailer
 - [ ] Base game: lobby, Normal mode and Infection (being built by Easton)
-- [ ] Our additions on top: Be the Monster, Tail Gunners, Story Mode, online servers and more
+- [ ] Our additions on top: Be the Monster, Tail Gunners, Battle Royale, Story Mode, online servers and more
 - [ ] Private beta for testers on SideQuest
 - [ ] **Public release on SideQuest**
 
