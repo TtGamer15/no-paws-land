@@ -68,13 +68,16 @@ No Paw's Land is coming to **[SideQuest](https://sidequestvr.com)**, the free ap
 
 When it's out, the game file will be on this page under **[Releases](../../releases)**, and you'll be able to install it straight from SideQuest in your headset.
 
-**Never used SideQuest?** It takes about 10–15 minutes to set up once:
+**Never used SideQuest?** You don't need a PC or developer mode. Do it all in your headset:
 
-1. Make a free Meta developer account at **developers.meta.com** (same account as your headset).
-2. In the **Meta Horizon** app on your phone: **Devices → your headset → Headset Settings → Developer Mode → On**, then restart the headset.
-3. On your PC, get the **SideQuest Easy Installer** from **[sidequestvr.com/setup-howto](https://sidequestvr.com/setup-howto)**, plug in your Quest and allow USB debugging.
-4. Click **Install SideQuest in your headset**, open it from **Unknown Sources**, and link it with the 6-digit code at **sdq.st/link**.
-5. Search **No Paw's Land** in SideQuest and install it.
+1. Open the **Browser**, go to **[sdq.st/go](https://sdq.st/go)** and download SideQuest.
+2. Open the **Files** app and find it in **Downloads**. Tap the **three dots → Open with → Package Installer** (or **Package Manager**) **→ Install**.
+   If it says unknown apps are blocked, tap **Settings**, turn on **Allow from this source**, then go back and tap **Install**.
+3. Open SideQuest, search **No Paw's Land** and install it.
+
+**Want it from GitHub instead?** Download the game file in your headset's Browser and open it the same way. It's the same game on the same servers.
+
+**Updating?** Install the new version over the old one. Don't uninstall first, or you'll lose your saves.
 
 The full step-by-step guide is in **#how-to-install** on our [Discord](https://discord.gg/8N836xtmXn).
 
