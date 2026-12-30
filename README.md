@@ -31,6 +31,17 @@
 
 🔒 **Private lobbies:** play with just your friends using a lobby code.
 
+## ✨ Also coming
+
+- 🕷️ **Pets.** The first one is the tiny fuzzy spider with the helmet from our Shorts.
+- 🐾 **Toe beans** on your paws. The idea came from a YouTube comment.
+- 🦊 **The Kitsune**, a monster with nine tails. Also from a YouTube comment.
+- 🤖 **Robot parts** for your fox, all the way up to a whole robot body. Yep, another YouTube comment.
+
+**Still thinking about it:** mixing and matching parts from different animals, like a different snout or tail.
+
+Got an idea? Leave a comment on one of our videos and it might end up in the game.
+
 ## 🏝️ Explore Grimtide Island
 
 <a href="https://ttgamer15.github.io/nopawsland/grimtide/"><img src="docs/grimtide-map.jpg" alt="Map of Grimtide Island" width="100%"></a>
@@ -71,7 +82,7 @@ The full step-by-step guide is in **#how-to-install** on our [Discord](https://d
 
 - [x] Discord server and trailer
 - [ ] Base game: lobby, Normal mode and Infection (being built by Easton)
-- [ ] Our additions on top: Be the Monster, Tail Gunners, Battle Royale, Story Mode, online servers and more
+- [ ] Our additions on top: Be the Monster, Tail Gunners, Battle Royale, Story Mode, online servers, pets, toe beans, the Kitsune, robot parts and more
 - [ ] Private beta for testers on SideQuest
 - [ ] **Public release on SideQuest**
 
