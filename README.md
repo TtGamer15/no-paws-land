@@ -33,10 +33,10 @@
 
 ## ✨ Also coming
 
-- 🕷️ **Pets.** The first one is the tiny fuzzy spider with the helmet from our Shorts.
-- 🐾 **Toe beans** on your paws. The idea came from a YouTube comment.
-- 🦊 **The Kitsune**, a monster with nine tails. Also from a YouTube comment.
-- 🤖 **Robot parts** for your fox, all the way up to a whole robot body. Yep, another YouTube comment.
+- 🕷️ **Pets.** The first one is the tiny fuzzy spider with the helmet from [our Shorts](https://www.youtube.com/shorts/NhPpzrPZRJA).
+- 🐾 **Toe beans** on your paws. The idea came from a YouTube comment. [Watch the Short](https://www.youtube.com/shorts/akVIXnZwxuc)
+- 🦊 **The Kitsune**, a monster with nine tails. Also from a YouTube comment. [Watch the Short](https://www.youtube.com/shorts/FH3uAgW-OTs)
+- 🤖 **Robot parts** for your fox, all the way up to a whole robot body. NateCreates_Yt asked for it in a comment, so we tested it on Siguy. [Watch the Short](https://www.youtube.com/shorts/jYmCHiSchSM)
 
 **Still thinking about it:** mixing and matching parts from different animals, like a different snout or tail.
 
