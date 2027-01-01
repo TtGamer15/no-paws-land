@@ -27,7 +27,7 @@
 | **Be the Monster** | Play as one of the monsters and hunt down the foxes. |
 | **Tail Gunners** | Race around on motorcycles and shoot the other players while you're both on the move. |
 | **Battle Royale** | The safe zone keeps shrinking. The last fox standing wins. |
-| **Webball** | Like paintball, but everybody holds a spider. Pull the trigger to squeeze him and he shoots webs. Get hit and you're out. Pickle_sk1 came up with it in a comment. |
+| **Webball** | Like paintball, but everybody holds a spider. Pull the trigger to squeeze him and he shoots webs. Get hit and you're out. Pickle_sk1 came up with it in a comment. [Watch the Short](https://www.youtube.com/shorts/fXSgY3Thkfw) |
 | **Story Mode** | A big story campaign. More about it soon 👀 |
 
 🔒 **Private lobbies:** play with just your friends using a lobby code.
@@ -38,7 +38,7 @@
 - 🐾 **Toe beans** on your paws. The idea came from a YouTube comment. [Watch the Short](https://www.youtube.com/shorts/akVIXnZwxuc)
 - 🦊 **The Kitsune**, a monster with nine tails. Also from a YouTube comment. [Watch the Short](https://www.youtube.com/shorts/FH3uAgW-OTs)
 - 🤖 **Robot parts** for your fox, all the way up to a whole robot body. NateCreates_Yt asked for it in a comment, so we tested it on Siguy. [Watch the Short](https://www.youtube.com/shorts/jYmCHiSchSM)
-- 🦅 **A giant bird** in Story Mode that picks you up and drops you somewhere really hard to get down from. Get out of there or you're done for. Conman_king-f4r came up with it in a comment. It's already somewhere on the [Grimtide map](https://ttgamer15.github.io/nopawsland/grimtide/), if you can find it.
+- 🦅 **A giant bird** in Story Mode that picks you up and drops you somewhere really hard to get down from. Get out of there or you're done for. Conman_king-f4r came up with it in a comment. It's already somewhere on the [Grimtide map](https://ttgamer15.github.io/nopawsland/grimtide/), if you can find it. [Watch the Short](https://www.youtube.com/shorts/fXSgY3Thkfw)
 
 **Still thinking about it:** mixing and matching parts from different animals, like a different snout or tail.
 
@@ -66,7 +66,7 @@ Play alone with bots, together on one screen, or online: open a room and send yo
 
 ## 📥 Download
 
-No Paw's Land is coming to **[SideQuest](https://sidequestvr.com)**, the free app store for Quest games. We're aiming for **mid-January 2027**.
+No Paw's Land is coming to **[SideQuest](https://sidequestvr.com)**, the free app store for Quest games. We're aiming for **mid-January 2027**. The game is free, and there's nothing to buy in it.
 
 When it's out, the game file will be on this page under **[Releases](../../releases)**, and you'll be able to install it straight from SideQuest in your headset.
 
