@@ -16,7 +16,7 @@
 
 ## 🦊 About
 
-**No Paw's Land** is a VR game where you play as a fox and get around by running and climbing with your arms. Play with your friends in private lobbies, hunt each other down, be the last fox standing, race on motorcycles, and explore a big story campaign.
+**No Paw's Land** is a VR game where you play as a fox and get around by running and climbing with your arms. Play with your friends in private lobbies, hunt each other down, be the last fox standing, race on motorcycles, shoot webs out of a spider, and explore a big story campaign.
 
 ## 🎮 Game modes
 
@@ -27,6 +27,7 @@
 | **Be the Monster** | Play as one of the monsters and hunt down the foxes. |
 | **Tail Gunners** | Race around on motorcycles and shoot the other players while you're both on the move. |
 | **Battle Royale** | The safe zone keeps shrinking. The last fox standing wins. |
+| **Webball** | Like paintball, but everybody holds a spider. Pull the trigger to squeeze him and he shoots webs. Get hit and you're out. Pickle_sk1 came up with it in a comment. |
 | **Story Mode** | A big story campaign. More about it soon 👀 |
 
 🔒 **Private lobbies:** play with just your friends using a lobby code.
@@ -37,8 +38,7 @@
 - 🐾 **Toe beans** on your paws. The idea came from a YouTube comment. [Watch the Short](https://www.youtube.com/shorts/akVIXnZwxuc)
 - 🦊 **The Kitsune**, a monster with nine tails. Also from a YouTube comment. [Watch the Short](https://www.youtube.com/shorts/FH3uAgW-OTs)
 - 🤖 **Robot parts** for your fox, all the way up to a whole robot body. NateCreates_Yt asked for it in a comment, so we tested it on Siguy. [Watch the Short](https://www.youtube.com/shorts/jYmCHiSchSM)
-- 🕸️ **A web fight mode.** It's like paintball, but everybody holds a spider. Pull the trigger to squeeze him and he shoots webs. Get hit and you're out. Pickle_sk1 came up with it in a comment.
-- 🦅 **A giant bird** in Story Mode that picks you up and drops you somewhere really hard to get down from. Get out of there or you're done for. Conman_king-f4r came up with it in a comment.
+- 🦅 **A giant bird** in Story Mode that picks you up and drops you somewhere really hard to get down from. Get out of there or you're done for. Conman_king-f4r came up with it in a comment. It's already somewhere on the [Grimtide map](https://ttgamer15.github.io/nopawsland/grimtide/), if you can find it.
 
 **Still thinking about it:** mixing and matching parts from different animals, like a different snout or tail.
 
@@ -87,7 +87,7 @@ The full step-by-step guide is in **#how-to-install** on our [Discord](https://d
 
 - [x] Discord server and trailer
 - [ ] Base game: lobby, Normal mode and Infection (being built by Easton)
-- [ ] Our additions on top: Be the Monster, Tail Gunners, Battle Royale, Story Mode, online servers, pets, toe beans, the Kitsune, robot parts, the web fight mode, the giant bird and more
+- [ ] Our additions on top: Be the Monster, Tail Gunners, Battle Royale, Webball, Story Mode, online servers, pets, toe beans, the Kitsune, robot parts, the giant bird and more
 - [ ] Private beta for testers on SideQuest
 - [ ] **Public release on SideQuest**
 

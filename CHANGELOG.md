@@ -6,5 +6,5 @@ Version numbers go **major.minor.patch** (for example `0.2.1`). Beta versions st
 ## Unreleased
 
 - Base game in progress: lobby, Normal mode and Infection (being built by Easton)
-- Next up after that: Be the Monster, Tail Gunners, Battle Royale, Story Mode and online servers
-- Also on the list: pets (the fuzzy spider is first), toe beans, the Kitsune monster, robot parts, a web fight mode and a giant bird
+- Next up after that: Be the Monster, Tail Gunners, Battle Royale, Webball, Story Mode and online servers
+- Also on the list: pets (the fuzzy spider is first), toe beans, the Kitsune monster, robot parts and a giant bird
