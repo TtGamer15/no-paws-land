@@ -33,10 +33,12 @@
 
 ## ✨ Also coming
 
-- 🕷️ **Pets.** The first one is the tiny fuzzy spider with the helmet from [our Shorts](https://www.youtube.com/shorts/NhPpzrPZRJA).
+- 🕷️ **Pets.** The first one is the tiny fuzzy spider with the helmet, and he needs a name. [Comment one on his Short](https://www.youtube.com/shorts/MmlozWh6zV4). The three with the most likes go in a post on Saturday, January 2, and then you vote.
 - 🐾 **Toe beans** on your paws. The idea came from a YouTube comment. [Watch the Short](https://www.youtube.com/shorts/akVIXnZwxuc)
 - 🦊 **The Kitsune**, a monster with nine tails. Also from a YouTube comment. [Watch the Short](https://www.youtube.com/shorts/FH3uAgW-OTs)
 - 🤖 **Robot parts** for your fox, all the way up to a whole robot body. NateCreates_Yt asked for it in a comment, so we tested it on Siguy. [Watch the Short](https://www.youtube.com/shorts/jYmCHiSchSM)
+- 🕸️ **A web fight mode.** It's like paintball, but everybody holds a spider. Pull the trigger to squeeze him and he shoots webs. Get hit and you're out. Pickle_sk1 came up with it in a comment.
+- 🦅 **A giant bird** in Story Mode that picks you up and drops you somewhere really hard to get down from. Get out of there or you're done for. Conman_king-f4r came up with it in a comment.
 
 **Still thinking about it:** mixing and matching parts from different animals, like a different snout or tail.
 
@@ -85,7 +87,7 @@ The full step-by-step guide is in **#how-to-install** on our [Discord](https://d
 
 - [x] Discord server and trailer
 - [ ] Base game: lobby, Normal mode and Infection (being built by Easton)
-- [ ] Our additions on top: Be the Monster, Tail Gunners, Battle Royale, Story Mode, online servers, pets, toe beans, the Kitsune, robot parts and more
+- [ ] Our additions on top: Be the Monster, Tail Gunners, Battle Royale, Story Mode, online servers, pets, toe beans, the Kitsune, robot parts, the web fight mode, the giant bird and more
 - [ ] Private beta for testers on SideQuest
 - [ ] **Public release on SideQuest**
 
